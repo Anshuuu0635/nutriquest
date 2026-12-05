@@ -3,6 +3,7 @@
 A gamified food tracker for hostellers, families and friends. It tracks **calories, macros, fiber, sugar, saturated fat, cholesterol, sodium, 15 vitamins & minerals, and all 9 essential amino acids**. It also tells you which protein building block you're missing and what to eat to fix it.
 
 - **Log food two ways:** type it (“2 roti, 1 katori dal and a glass of chai”) or snap a photo of your plate (AI).
+- **Mess-menu friendly:** understands mess spellings like “Panneer”, “Idly”, “Kitchadi”, “Cr. of Brocoli soup”, “Gobi 65”.
 - **Smart units:** katori, bowl, cup, glass, piece, slice, tbsp, 100g and more. Each food uses a sensible default.
 - **Targets from your body:** age, sex, height, weight, gym days per week and goal (lose / maintain / lean muscle / gain).
 - **Game layer:** daily “quest” completion %, XP and levels, streaks, badges.
@@ -37,7 +38,7 @@ Photo logging, and estimates for foods not in the built-in list, use Claude (`cl
 
 | What | Source |
 |---|---|
-| Food values | ~100 common Indian + global foods, per 100 g, approximated from USDA FoodData Central and IFCT 2017 (`js/foods.js`) |
+| Food values | ~170 common Indian + global foods (incl. ~70 South / North Indian hostel-mess dishes: pongal, vada, rasam, poriyal, kootu, BBJ, BPB…), per 100 g, approximated from USDA FoodData Central and IFCT 2017 (`js/foods.js`) |
 | Calories | Mifflin–St Jeor BMR × activity (1.3 + 0.06 × gym days) ± goal adjustment |
 | Protein | 0.9–1.8 g/kg depending on gym days, +0.2 g/kg when cutting or building muscle |
 | Vitamins & minerals | ICMR-NIN 2020 / US DRI adult values by sex and age |
