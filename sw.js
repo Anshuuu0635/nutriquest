@@ -1,5 +1,5 @@
 // Offline cache for the app shell. Bump VERSION when you change files.
-const VERSION = 'nutriquest-v2';
+const VERSION = 'nutriquest-v3';
 const SHELL = [
   './', './index.html', './css/styles.css', './manifest.webmanifest', './icon.svg',
   './js/app.js', './js/foods.js', './js/nutrition.js', './js/parser.js', './js/store.js', './js/ai.js',
