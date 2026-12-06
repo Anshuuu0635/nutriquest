@@ -257,6 +257,10 @@ const RAW = [
     585, 24, 21, 50, 8.0, 4.2, 6.9, 0, 6, 658, 54, 2.3, 176, 3.3, 358, 0, 0, 0, 6.9, 0, 0.44, 0.10, 13.5, 0.26, 145, 0],
   ['peanut_butter', 'Peanut Butter', 'pb', 'nut', 'tbsp', { tbsp: 16, tsp: 5 }, 0,
     588, 25, 20, 50, 6.0, 9.2, 10.3, 0, 459, 649, 43, 1.9, 168, 2.9, 339, 0, 0, 0, 9.0, 0.3, 0.08, 0.11, 13.4, 0.44, 87, 0],
+  // From the pack label (per 100 g): energy, protein, carbs, fibre, sugar, fat, sat fat,
+  // cholesterol, sodium. Other micros estimated from peanuts (68%) + whey (10%).
+  ['protein_pb', 'Protein Peanut Butter (whey, dark choc)', 'protein peanut butter,whey peanut butter,chocolate peanut butter,dark chocolate peanut butter,high protein peanut butter', 'nut', 'serving', { serving: 32, tbsp: 16, tsp: 5 }, 0,
+    560.5, 30, 25.7, 38.8, 7.2, 12.6, 6.3, 14.9, 190.8, 600, 90, 2.2, 150, 2.8, 360, 0, 0, 0, 6.0, 0.3, 0.30, 0.20, 9.0, 0.30, 90, 0.1],
   ['cashews', 'Cashews', 'kaju', 'nut', 'handful', { handful: 25, piece: 1.5 }, 0,
     553, 18, 30, 44, 3.3, 5.9, 7.8, 0, 12, 660, 37, 6.7, 292, 5.8, 593, 0, 0.5, 0, 0.9, 34, 0.42, 0.06, 1.1, 0.42, 25, 0],
   ['walnuts', 'Walnuts', 'akhrot', 'nut', 'handful', { handful: 25, piece: 4 }, 0,
