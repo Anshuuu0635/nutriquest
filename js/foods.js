@@ -191,6 +191,10 @@ const RAW = [
   // ---------- Grains & breakfast ----------
   ['oats', 'Oats (cooked in water)', 'oatmeal,porridge,daliya,dalia,plain oats', 'oats', 'bowl', { bowl: 200, cup: 235 }, 0,
     71, 2.5, 12, 1.5, 1.7, 0.3, 0.3, 0, 49, 70, 9, 0.9, 27, 1.0, 77, 0, 0, 0, 0.1, 0.3, 0.08, 0.02, 0.2, 0.01, 6, 0],
+  // Values from the pack label (per 100 g dry): energy, protein, carbs, fibre, sugar, fat,
+  // sat fat, cholesterol, sodium, magnesium. Other micros estimated from whole oats.
+  ['protein_oats', 'Protein Oats (chocolate, dry)', 'protein oats,chocolate protein oats,choco protein oats,high protein oats', 'oats', 'serving', { serving: 50, scoop: 50, bowl: 50 }, 0,
+    392, 26, 54.6, 7.8, 9.6, 14, 2.1, 0, 130, 450, 80, 4.5, 176, 3.5, 450, 0, 0, 0, 0.5, 1, 0.50, 0.15, 1.5, 0.15, 40, 0],
   ['bread', 'Bread (white)', 'white bread,toast,pav,pao', 'wheat', 'slice', { slice: 25 }, 0,
     265, 9.0, 49, 3.2, 2.7, 5.0, 0.7, 0, 490, 115, 150, 3.6, 23, 0.7, 98, 0, 0, 0, 0.2, 0.2, 0.47, 0.30, 4.8, 0.08, 110, 0],
   ['brown_bread', 'Bread (whole wheat)', 'brown bread,multigrain bread,atta bread', 'wheat', 'slice', { slice: 28 }, 0,
